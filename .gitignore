@@ -1,0 +1,13 @@
+# Checkpoints are large and produced by training; the repository ships the
+# results and the code, not a git copy of 1 GB of weights.
+checkpoints/
+
+# Jupyter
+notebooks/.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/

@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "genres": {
+    "news": {
+      "docs": 3571,
+      "train": 3213,
+      "val": 179,
+      "test": 179,
+      "sha256": "4278e02fae4b8f1954b2e5c1e6e73b6313be59e60936cc59bdf0e60d8ae134a5"
+    },
+    "fiction": {
+      "docs": 509,
+      "train": 459,
+      "val": 25,
+      "test": 25,
+      "sha256": "cee7df89fb24f173d51d69020b44e960e21b9f264d250eadb16ab6f57c7deb64"
+    },
+    "conversation": {
+      "docs": 310,
+      "train": 278,
+      "val": 16,
+      "test": 16,
+      "sha256": "a921eee47453b787972d221b2460893a387cf3704be59c5c062e62bf6ffcb4e0"
+    },
+    "social": {
+      "docs": 21514,
+      "train": 19362,
+      "val": 1076,
+      "test": 1076,
+      "sha256": "1c661c6c20b968183111c5f52687e3d23a833746ba2654ee3ee478f12175b92f"
+    },
+    "popular_science": {
+      "docs": 432,
+      "train": 388,
+      "val": 22,
+      "test": 22,
+      "sha256": "9bf3be8136e182ec83d8bf805bd245c27438b7b7bd5ce291c94587592d053284"
+    }
+  },
+  "total_docs": 26336
+}

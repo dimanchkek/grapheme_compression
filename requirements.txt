@@ -1,5 +1,4 @@
-# Direct dependencies, pinned to the versions verified in the parent study
-# (conda env `cu121py312`, Python 3.12). This is not a transitive freeze.
+# py 3.12
 torch==2.8.0
 transformers==5.13.0
 tokenizers==0.22.2
